@@ -1,0 +1,19 @@
+body{
+    background-color: #313131;
+    color:#fff;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-align: center;
+    font-size: 22px;
+}
+
+
+button{
+    padding:10px;
+    text-align: center;
+    background-color: rgb(0, 111, 33);
+    color:whitesmoke;
+    border:1px solid rgb(85, 255, 0);
+    border-radius:4;
+
+}
+

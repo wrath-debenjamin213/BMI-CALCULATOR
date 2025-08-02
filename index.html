@@ -1,0 +1,53 @@
+<!--Coding a bmi calculator -->
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>BMI CALCULATOR</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+
+        <!--Coding something for the bmi calculator-->
+        <header>
+            <h2>BMI CALCULATOR 💪🏻🏋🏻</h2>
+            <p>This program is for calculating the BMI based on the values given by the user</p>
+        </header>
+
+        <main>
+            <!--Here we will add the form-->
+            <form>
+                <p>
+                    <label for="height">Height</label>
+                    <input type="text" id = "height">
+                </p>
+
+                <p>
+                    <label for="weight">Weight</label>
+                    <input type="text" id = "weight">
+                </p>
+
+                <p>
+                    <label for="gender">Gender</label>
+                    <input type="radio" name = "gender" id = "male" value = "male"> Male
+                    <input type="radio" name = "gender" id = "female" value = "female" > Female
+                </p>
+
+                <p>
+                    <button>CALCULATE</button>
+                </p>
+
+            </form>
+
+
+            <p id = "resultParagraph"></p>
+
+            <!--Adding the script over here!-->
+        </main>
+
+        
+    </body>
+    <!--Adding the js file link-->
+    <script src = "script.js"></script>
+</html>
